@@ -1,0 +1,104 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f0f8; /* soft pastel background */
+    color: #2e2e2e;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: #d4c1ec; /* soft lavender */
+    text-align: center;
+    padding: 25px 0;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2em;
+    color: #4b2e83; /* deep purple */
+}
+
+.header p {
+    margin: 5px 0 0 0;
+    font-weight: 400;
+    color: #6b4ca6;
+}
+
+.search {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.search input {
+    width: 85%;
+    padding: 12px 15px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    background-color: #f0e6f7; /* very soft lavender */
+    color: #4b2e83;
+}
+
+.song-list {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.song {
+    background: #f0e6f7;
+    margin: 12px 0;
+    padding: 15px 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 8px rgba(180, 180, 180, 0.3);
+}
+
+.song:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 12px rgba(180, 180, 180, 0.4);
+}
+
+.song.playing {
+    background: #fbcffb; /* soft pink for playing song */
+    color: #4b2e83;
+}
+
+.song-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.song-title {
+    font-weight: 600;
+    font-size: 1.1em;
+    color: #4b2e83;
+}
+
+.song-artist {
+    font-weight: 300;
+    font-size: 0.9em;
+    color: #6b4ca6;
+}
+
+.controls {
+    font-size: 1.3em;
+}
+
+.now-playing {
+    text-align: center;
+    margin: 0 auto 30px auto;
+    padding: 18px;
+    max-width: 600px;
+    border-radius: 15px;
+    background: #d4c1ec; /* matching header */
+    color: #4b2e83;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(180,180,180,0.3);
+}

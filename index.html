@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoBeat - Tamil Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>NeoBeat</h1>
+    <p>Feel the Tamil Vibes</p>
+</div>
+
+<div class="search">
+    <input type="text" placeholder="Search songs or artists...">
+</div>
+
+<div class="song-list">
+    <div class="song" onclick="playSong(this, 'Vaathi Coming - Master')">
+        <div class="song-info">
+            <span class="song-title">Vaathi Coming</span>
+            <span class="song-artist">Anirudh Ravichander</span>
+        </div>
+        <div class="controls">▶️</div>
+    </div>
+    <div class="song" onclick="playSong(this, 'Arabic Kuthu - Beast')">
+        <div class="song-info">
+            <span class="song-title">Arabic Kuthu</span>
+            <span class="song-artist">Anirudh Ravichander</span>
+        </div>
+        <div class="controls">▶️</div>
+    </div>
+    <div class="song" onclick="playSong(this, 'Kutty Story - Master')">
+        <div class="song-info">
+            <span class="song-title">Kutty Story</span>
+            <span class="song-artist">Thalapathy Vijay</span>
+        </div>
+        <div class="controls">▶️</div>
+    </div>
+    <div class="song" onclick="playSong(this, 'Naan Pizhaippeno - Enai Noki Paayum Thota')">
+        <div class="song-info">
+            <span class="song-title">Naan Pizhaippeno</span>
+            <span class="song-artist">Darshan Raval</span>
+        </div>
+        <div class="controls">▶️</div>
+    </div>
+</div>
+
+<div class="now-playing" id="nowPlaying">
+    Select a song to start listening
+</div>
+
+<script>
+function playSong(songElement, songName) {
+    const songs = document.querySelectorAll('.song');
+    songs.forEach(song => song.classList.remove('playing'));
+    songElement.classList.add('playing');
+    document.getElementById('nowPlaying').textContent = "Now Playing: " + songName;
+}
+</script>
+
+</body>
+</html>
